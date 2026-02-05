@@ -1,6 +1,7 @@
 //import { TiposBasicos } from "./typescript/TiposBasicos";
 
-import { HookUseEffect } from "./typescript/HookUseEffect";
+//import { HookUseEffect } from "./typescript/HookUseEffect";
+import { Usuarios } from "./typescript/Usuarios";
 
 //import { Contador } from "./typescript/Contador";
 //import { Funciones } from "./typescript/Funciones";
@@ -17,7 +18,8 @@ export const App = () => {
       {/* <Interfaces/> */}
       {/* <Funciones/> */}
       {/* <Contador/> */}
-      <HookUseEffect/>
+      {/* <HookUseEffect/> */}
+      <Usuarios/>
     </div>
   )
 }
